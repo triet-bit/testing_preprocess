@@ -1,0 +1,1 @@
+python3 preprocess_evaluator.py --data_dir /home/minhtriet/Downloads/aptos2019-blindness-detection/train_images --n_samples 100

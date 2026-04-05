@@ -1,0 +1,4 @@
+scikit-image
+pandas
+opencv-python
+numpy
